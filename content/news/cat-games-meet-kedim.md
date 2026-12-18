@@ -76,7 +76,7 @@ The clever part is how he grows up. A happy Kedim grows from Kitten to Kid, Teen
 | Running and jumping | Kedimz Adventure |
 | Fast action | Meowstronauts |
 
-All five are free, play in your browser on a phone, tablet or computer, and save your progress on your device. There are no ads while you play.
+All five are free, play in your browser on a phone, tablet or computer, and save your progress on your device.
 
 {{card kedim-therapist}}
 {{card baby-kedim}}

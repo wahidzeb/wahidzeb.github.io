@@ -65,7 +65,7 @@ Every tile type you clear goes into the **Kedai Collection**, an album of 24 ite
 
 ### Is Kedai Tile Trip free?
 
-Yes. All 36 levels and both modes are free in the browser, with no download, no account and no ads during play.
+Yes. All 36 levels and both modes are free in the browser, with no download and no account.
 
 ### Is it suitable for children?
 

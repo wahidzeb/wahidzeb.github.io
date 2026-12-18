@@ -65,7 +65,7 @@ Each festival has 3 stars, 9 in total:
 
 ### Is Kedim's Merge Masak free?
 
-Yes. All three festivals are free in the browser, with no download, no account, no energy timer and no ads during play.
+Yes. All three festivals are free in the browser, with no download, no account and no energy timer.
 
 ### Is it suitable for children?
 

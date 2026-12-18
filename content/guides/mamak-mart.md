@@ -73,7 +73,7 @@ New things open one after another, and the next coin circles appear on the floor
 
 ## Is Mamak Mart good for children?
 
-Yes. There is no chat, no ads during play and nothing to buy. Nobody gets hurt: a customer who waits too long simply walks out looking a little sad. The one-thumb controls are easy for young players, and the shop keeps growing at a gentle pace.
+Yes. There is no chat and nothing to buy. Nobody gets hurt: a customer who waits too long simply walks out looking a little sad. The one-thumb controls are easy for young players, and the shop keeps growing at a gentle pace.
 
 ## Common questions
 

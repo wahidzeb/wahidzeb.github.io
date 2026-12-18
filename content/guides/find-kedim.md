@@ -60,7 +60,7 @@ Every finished picture gives a sticker for your album. Beating the clock in any 
 
 ## Is Find Kedim! good for children?
 
-Yes. It is calm, there is no losing in the normal game, and reading is hardly needed, since the game uses pictures and icons. There is no chat, no ads during play and nothing to buy. The people in the pictures wear modest clothes and the scenes show everyday life in Malaysia, which makes it a nice game to play together and talk about what you see.
+Yes. It is calm, there is no losing in the normal game, and reading is hardly needed, since the game uses pictures and icons. There is no chat and nothing to buy. The people in the pictures wear modest clothes and the scenes show everyday life in Malaysia, which makes it a nice game to play together and talk about what you see.
 
 ## Common questions
 

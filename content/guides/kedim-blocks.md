@@ -57,7 +57,7 @@ Kedim Blocks has three looks for the blocks: the plain clay blocks, a **Batik** 
 
 ## Is Kedim Blocks good for children?
 
-Yes. There is no chat, no ads during play and nothing to buy. The early Adventure levels are made so that young children can win them, and Kedim's helping paw stops the first levels from ending too soon. Older players and adults will find the later Adventure levels, the Daily board and a high Endless score a proper challenge.
+Yes. There is no chat and nothing to buy. The early Adventure levels are made so that young children can win them, and Kedim's helping paw stops the first levels from ending too soon. Older players and adults will find the later Adventure levels, the Daily board and a high Endless score a proper challenge.
 
 ## Common questions
 

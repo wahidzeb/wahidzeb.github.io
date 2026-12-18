@@ -71,7 +71,7 @@ To keep a photo on your phone, tap **📷 Save picture** on the photo screen or 
 
 ## Is Raya Style Studio good for children?
 
-Yes. It was made with younger players in mind: big buttons, short sentences, no timer and no way to fail. There is no chat, no ads during play and nothing to buy. It is also a gentle way to learn the names of Raya clothes such as baju kurung, baju Melayu, sampin, songkok and songket.
+Yes. It was made with younger players in mind: big buttons, short sentences, no timer and no way to fail. There is no chat and nothing to buy. It is also a gentle way to learn the names of Raya clothes such as baju kurung, baju Melayu, sampin, songkok and songket.
 
 ## Common questions
 

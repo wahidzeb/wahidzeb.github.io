@@ -63,7 +63,7 @@ If you want a challenge, switch on **Hard mode** in Settings. Every level then h
 
 ## Is Pasar Malam Sort good for children?
 
-Yes. There is no chat, no ads during play and nothing to buy. The first levels are short and simple, there is no timer unless you switch on Hard mode, and Undo and Hint are always free, so young players never get stuck for long. The snack book is a fun way to learn the names of Malaysian foods.
+Yes. There is no chat and nothing to buy. The first levels are short and simple, there is no timer unless you switch on Hard mode, and Undo and Hint are always free, so young players never get stuck for long. The snack book is a fun way to learn the names of Malaysian foods.
 
 ## Common questions
 

@@ -79,7 +79,7 @@ Come back each day for a free gift of coins. The gift grows over a 7-day streak,
 
 ### Is Kedim Laundry Shop free?
 
-Yes. All 30 days are free in the browser, with no download, no account and no ads during play.
+Yes. All 30 days are free in the browser, with no download and no account.
 
 ### How long is a day?
 

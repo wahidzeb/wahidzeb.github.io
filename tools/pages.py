@@ -15,8 +15,10 @@ ADSENSE_META = '<meta name="google-adsense-account" content="ca-pub-192489034943
 # AdSense loader (approved by Zaib 2026-11-26). Content pages only: home, /guides/*, /news/*, /games/* categories.
 # Never on play pages (/<slug>/, separate repos), info pages, redirect stubs or the 404. No <ins> units yet.
 ADSENSE_SCRIPT = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1924890349431110" crossorigin="anonymous"></script>'
+ADSENSE_SCRIPT_CHILD = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1924890349431110" crossorigin="anonymous" data-tag-for-age-treatment="1"></script>'
+KIDS_TFAT_PATHS = {'/games/kids/'} | {f'/guides/{s}/' for s in ['baby-kedim', 'beat-buddies', 'betta-bestie', 'critter-keep-rescue', 'dream-room', 'find-kedim', 'kedim-therapist', 'kedims-brain-doodles', 'kedims-merge-masak', 'noor-quest', 'raya-style-studio', 'silly-sprout-garden', 'sunny-acres']}
 ADSENSE_PATHS = ("/guides/", "/news/", "/games/")
-def adsense_script(path): return ADSENSE_SCRIPT if (path == "/" or path.startswith(ADSENSE_PATHS)) else ""
+def adsense_script(path): return (ADSENSE_SCRIPT_CHILD if path in KIDS_TFAT_PATHS else ADSENSE_SCRIPT) if (path == "/" or path.startswith(ADSENSE_PATHS)) else ""
 OWNER = "Zaib"
 GA_TAG = """<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0WE2FDHVM9"></script>
@@ -482,7 +484,7 @@ dict(slug='betta-bestie', name='Betta Bestie', genre='Pets', color='#3b82f6',
   about='Betta Bestie is a free, kid-friendly virtual pet game. Your betta never gets hurt: if you are away she just feels a little sad until you come back. Feed her every day to grow your streak and open a daily gift.',
   how=['Feed her daily: tap Feed, then tap the water to drop pellets. Stop when she says she is full.', 'Tap Clean to rub away algae and use Water for a fresh water change.', 'Tap her to say hi; drag your finger and she follows.', 'Play five mini-games to earn coins and XP.', 'Spend coins in the Shop on decor, plants, gravel, TV channels and cushions. Level up to unlock new colours.'],
   controls=[('Feed, pet, pop, jump', 'Tap', 'Click'), ('Lead her, wipe algae', 'Drag', 'Drag')],
-  features=['A gorgeous animated betta in 10 colours', 'Cosy room with a blue sofa, TV cartoons and real day/night', '5 mini-games plus TV time', 'Daily streak, daily gift, levels and 19 achievements', 'Free, no ads during play, saves on your device']),
+  features=['A gorgeous animated betta in 10 colours', 'Cosy room with a blue sofa, TV cartoons and real day/night', '5 mini-games plus TV time', 'Daily streak, daily gift, levels and 19 achievements', 'Free to play, saves on your device']),
 dict(slug='kedim-laundry-shop', name='Kedim Laundry Shop', genre='Simulation', color='#2a9fc9',
   tagline='A cosy laundry shop game: wash, dry and fold for a queue of cat customers, keep them happy and grow the shop over 30 days.',
   about=['Kedim Laundry Shop is a free laundry shop game. Kedim, a black cat in a pink polka-dot headscarf and a blue apron, runs a little neighbourhood laundry, and cat customers queue at the counter with a basket of clothes and a patience heart.', 'Move every basket from washer to dryer to folding table and hand it back before the heart runs out. Happy customers tip more, and serving people close together builds a combo. There are 30 days with three stars each, new twists like stains, lost socks, express customers, ironing and big baskets, and a Shop full of faster machines, comfy extras and decorations.'],
@@ -723,7 +725,7 @@ def nav(active=None):
 def footer():
     links = "".join(f'<a href="{u}">{e(t)}</a>' for u, t in live_links(FOOTER_LINKS))
     return (f'<footer><nav aria-label="Site">{links}</nav>'
-            f'<p>Free games made by <b>{OWNER}</b> for players of all ages. No downloads, no sign-up, no ads during play.</p>'
+            f'<p>Free games made by <b>{OWNER}</b> for players of all ages. No downloads, no sign-up, free to play.</p>'
             f'<p>© {datetime.date.today().year} Games by Zaib</p></footer>')
 
 def page(path, title, desc, body, og_image="/img/og.jpg", ld=None, og_type="website", active=None, extra_head=""):
@@ -859,10 +861,10 @@ def about():
 <li>No accounts, so children never type in a name, email or password.</li>
 <li>No real-money purchases. Coins and upgrades are earned only by playing.</li>
 <li>No gore and no bad language. Conflict is cartoon-style and silly.</li>
-<li><strong>No ads during play.</strong> If ads appear on this site, they appear only on pages such as the home page, guides and news, never inside or over a game.</li></ul>
+<li><strong>Ads kept out of the way.</strong> If ads appear on this site, they follow our <a href="/privacy/">Privacy Policy</a> and stay clear of your game screen.</li></ul>
 <p>Grown-ups can read the <a href="/privacy/">Privacy Policy</a> to see exactly what is and is not collected.</p>
 <h2>Free to play</h2>
-<p>All the games are free. To help pay for making new games and keeping the site running, the site may show ads from Google on its pages, as explained in the <a href="/privacy/">Privacy Policy</a>. The games themselves stay ad-free.</p>
+<p>All the games are free. To help pay for making new games and keeping the site running, the site may show ads from Google on its pages, as explained in the <a href="/privacy/">Privacy Policy</a>.</p>
 <h2>Getting help</h2>
 <p>Stuck on a level or wondering how saving works? Every game has a full <a href="/guides/">guide</a>, and you can reach Zaib with the Contact us button on the <a href="/contact/">contact page</a>.</p>"""
     ld = [{"@context": "https://schema.org", "@type": "AboutPage", "name": "About Games by Zaib", "url": SITE + "/about/",
@@ -870,7 +872,7 @@ def about():
                           "address": {"@type": "PostalAddress", "addressCountry": "MY"},
                           "founder": {"@type": "Person", "name": "Jahan Zaib", "alternateName": OWNER, "jobTitle": "Independent game maker"}}}]
     page("/about/", "About Games by Zaib: Free Family-Friendly Games Made by Zaib",
-         "Who makes Games by Zaib, how each game is designed and tested, why the games are safe for kids, and how the site stays free with no ads during play.", body, ld=ld)
+         "Who makes Games by Zaib, how each game is designed and tested, why the games are safe for kids, and how the site stays free to play.", body, ld=ld)
 
 def contact():
     if EMAIL:

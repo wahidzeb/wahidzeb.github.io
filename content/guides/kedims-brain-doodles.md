@@ -66,7 +66,7 @@ Tap **Hint** once and Kedim shows a hint and reads it out loud. Tap it again and
 
 ### Is Kedim's Brain Doodles free?
 
-Yes. All 40 puzzles are free to play in the browser, with no download, no account and no ads during play.
+Yes. All 40 puzzles are free to play in the browser, with no download and no account.
 
 ### Is it suitable for children?
 
